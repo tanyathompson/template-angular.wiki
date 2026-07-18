@@ -3,7 +3,9 @@
 [Step-by-step Guide](https://www.freecodecamp.org/news/node-version-manager-nvm-install-guide/)
 For Windows: [`nvm-windows]`(https://github.com/coreybutler/nvm-windows/releases)
 
-Once it's installed, you should be able to type `nvm` into your bash terminal
+Once it's installed, you should be able to type `nvm` into your bash terminal. See all commands below.
+
+Use `nvm install` to install a specific version; `nvm install latest` will get the latest, and `nvm install lts` will get the most recent lts version
 ```
 Usage:
  
