@@ -1,7 +1,7 @@
 # Install NVM
 ### Windows: Download `nvm-windows`
 [Step-by-step Guide](https://www.freecodecamp.org/news/node-version-manager-nvm-install-guide/)
-For Windows: [`nvm-windows]`(https://github.com/coreybutler/nvm-windows/releases)
+For Windows: `[nvm-windows](https://github.com/coreybutler/nvm-windows/releases)`
 
 Once it's installed, you should be able to type `nvm` into your bash terminal. See all commands below.
 
