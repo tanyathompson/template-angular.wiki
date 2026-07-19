@@ -27,4 +27,6 @@ Once done, commit and push to the repository
 Once you've initialized the project on `main`, I recommend setting up branch protection rules for `main`  
 [GitHub Setup](https://github.com/tanyathompson/template-angular/wiki/GitHub-setup)  
 
-
+### Run the app
+At this point, you should be able to run the app locally using:  
+`ng serve`
