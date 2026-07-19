@@ -10,3 +10,5 @@ Recommended settings:
 <img alt="image" src="https://github.com/user-attachments/assets/efee5948-881c-4352-947e-3b74b9af1ef7" />  
 
 <img alt="image" src="https://github.com/user-attachments/assets/14330159-0bbc-439d-87d0-d63dbc81e6ac" />
+
+Note: If you're creating a brand new app and don't have anything deployed yet, I recommend going back and disabling the rule until you deploy for the first time
