@@ -18,6 +18,8 @@ Do you want to enable Server-Side Rendering (SSR) and Static Site Generation (SS
 Which AI tools do you want to configure with Angular best practices? https://angular.dev/ai/develop-with-ai
  None
 ```
-Should generate something like this
+Should generate something like this  
 <img width="387" height="426" alt="image" src="https://github.com/user-attachments/assets/46e1cec0-b40d-4db2-b47d-7eda83f1cff6" />
+Once done, commit and push to the repository  
+<img width="317" height="266" alt="image" src="https://github.com/user-attachments/assets/bba470a9-cf92-48c7-b3f6-5aa702ddd141" />
 
