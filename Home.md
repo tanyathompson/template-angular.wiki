@@ -23,8 +23,9 @@ Which AI tools do you want to configure with Angular best practices? https://ang
 ```
 Should generate something like this  
 <img width="387" height="426" alt="image" src="https://github.com/user-attachments/assets/46e1cec0-b40d-4db2-b47d-7eda83f1cff6" />  
-Once done, commit and push to the repository  
+Once done, commit and push/publish to the repository  
 <img width="317" height="266" alt="image" src="https://github.com/user-attachments/assets/bba470a9-cf92-48c7-b3f6-5aa702ddd141" />  
+<img width="637" height="159" alt="image" src="https://github.com/user-attachments/assets/00385028-c600-42b0-8cc2-522ac127df7e" />
 
 ### Add Branch Protection Rules
 Once you've initialized the project on `main`, I recommend setting up branch protection rules for `main`  
