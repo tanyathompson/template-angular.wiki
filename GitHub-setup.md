@@ -1,5 +1,6 @@
-Set up branch protection rules  
-
+# GitHub Setup
+## Set up branch protection rules  
+Set up branch protection for `main`
 <img alt="image" src="https://github.com/user-attachments/assets/a9aa6a3e-0868-4f7e-9510-b97aaf407387" />  
 
 Recommended settings:  
