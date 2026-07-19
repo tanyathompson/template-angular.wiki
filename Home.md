@@ -1,3 +1,20 @@
 # Angular Template Project
-### Download `nvm-windows`
-https://github.com/coreybutler/nvm-windows/releases
+### Download and install `nvm-windows`
+Full guide here: [Install NVM](https://github.com/tanyathompson/template-angular/wiki/Install-NVM)
+Quick download link: https://github.com/coreybutler/nvm-windows/releases
+Note: Should now come with npm but if it doesn't, [instructions for npm here](https://docs.npmjs.com/about-npm-versions)
+### Install Angular CLI
+[Angular CLI](https://angular.dev/installation)
+`npm install -g @angular/cli`
+Note: you may have to re-run this the first time you switch to another version of node with `nvm use`
+### Create new Angular app
+In an existing repository: https://stackoverflow.com/questions/41190144/angular-cli-for-existing-github-project  
+`ng new <project-name> --directory .`
+```
+Which stylesheet system would you like to use?
+ Sass (SCSS)     [ https://sass-lang.com/documentation/syntax#scss                ]
+Do you want to enable Server-Side Rendering (SSR) and Static Site Generation (SSG/Prerendering)? (y/N)
+ n for private stuff you aren't hosting anywhere, y for something you want to host
+Which AI tools do you want to configure with Angular best practices? https://angular.dev/ai/develop-with-ai
+ None
+```
