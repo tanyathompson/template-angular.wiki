@@ -28,5 +28,4 @@ Once you've initialized the project on `main`, I recommend setting up branch pro
 [GitHub Setup](https://github.com/tanyathompson/template-angular/wiki/GitHub-setup)  
 
 ### Run the app
-At this point, you should be able to run the app locally using:  
-`ng serve`
+At this point, you should be able to run the app locally using `ng serve` and going to `http://localhost:4200/` (or wherever it tells you)
