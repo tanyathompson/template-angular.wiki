@@ -23,3 +23,8 @@ Should generate something like this
 Once done, commit and push to the repository  
 <img width="317" height="266" alt="image" src="https://github.com/user-attachments/assets/bba470a9-cf92-48c7-b3f6-5aa702ddd141" />  
 
+### Add Branch Protection Rules
+Once you've initialized the project on `main`, I recommend setting up branch protection rules for `main`  
+[GitHub Setup](https://github.com/tanyathompson/template-angular/wiki/GitHub-setup)  
+
+
