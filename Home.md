@@ -4,7 +4,7 @@ Full guide here: [Install NVM](https://github.com/tanyathompson/template-angular
 Quick download link: https://github.com/coreybutler/nvm-windows/releases
 ### Install a version of Node.js
 Run `nvm install` and choose a version, I recommend `lts`: `nvm install lts`  
-Once installed, run `nvm use` on the version you installed; `nvm use lts`
+Once installed, run `nvm use` on the version you installed; `nvm use lts`  
 Note: Should now come with npm but if it doesn't, [instructions for npm here](https://docs.npmjs.com/about-npm-versions)
 ### Install Angular CLI
 [Angular CLI](https://angular.dev/installation)
